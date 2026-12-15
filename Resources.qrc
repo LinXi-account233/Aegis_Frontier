@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/test">
+        <file>image/Code1.png</file>
+        <file>image/Untitled.png</file>
+        <file>image/Tur0.png</file>
+        <file>image/Tur1.png</file>
+        <file>image/Tur2.png</file>
+        <file>image/Tur3.png</file>
+        <file>image/map1.png</file>
+        <file>image/map2.png</file>
+        <file>image/map20.png</file>
+        <file>image/stop.png</file>
+        <file>image/lose.png</file>
+        <file>image/win.png</file>
+        <file>image/NPC_3.png</file>
+        <file>sound/bgm.mp3</file>
+        <file>sound/bgm1.mp3</file>
+        <file>image/mainmenu.png</file>
+        <file>image/Pro3.png</file>
+        <file>image/LevelInterface.png</file>
+        <file>image/HelpInterface.png</file>
+        <file>image/PauseButton.png</file>
+        <file>image/rocket.png</file>
+    </qresource>
+</RCC>
